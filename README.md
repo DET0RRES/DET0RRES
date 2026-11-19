@@ -4,6 +4,8 @@
 
 Me apasiona la tecnología y disfruto aprendiendo con proyectos propios. Me interesan especialmente la ciberseguridad y la inteligencia artificial, y me gusta entender cómo funcionan las cosas por dentro.
 
+[LinkedIn](https://www.linkedin.com/in/jorge-de-torres-su%C3%A1rez-9a4b14396/)
+
 ### Un proyecto personal
 
 **Bitácora Trading** es un diario de escritorio para Windows y macOS que funciona en local. Lo he desarrollado para registrar operaciones, guardar capturas y audios, y revisar cómo evoluciona cada cuenta.
